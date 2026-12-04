@@ -34,8 +34,7 @@ To write and execute Assembly Language Programs to perform arithmetic operations
 8. Stop.
 
 
-## FLOW CHART
-<img width="607" height="924" alt="image" src="https://github.com/user-attachments/assets/b5a7062d-e294-47cd-9683-a40de25e82de" />
+
 
 
 #### Program
@@ -87,10 +86,6 @@ END
 4. Subtract memory content.
 5. Store result.
 
-## FLOWCHART
-
-<img width="378" height="697" alt="image" src="https://github.com/user-attachments/assets/564c3c7a-33ce-4a1c-8920-beb5c24b9b47" />
-
 
 #### Program
 ```asm
@@ -139,9 +134,7 @@ END
 3. Multiply.
 4. Store result.
 
-##FLOWCHART
 
-<img width="569" height="806" alt="image" src="https://github.com/user-attachments/assets/88be88ff-2896-4a88-b73d-84ccffd2fcf9" />
 
 
 
@@ -195,8 +188,6 @@ END
 2. Perform division.
 3. Store result.
 
-   ## FLOWCHART
-<img width="1065" height="802" alt="image" src="https://github.com/user-attachments/assets/25b4a483-0d42-494b-8639-1af3ea17191b" />
 
 
 #### Program
